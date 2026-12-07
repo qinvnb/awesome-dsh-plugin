@@ -6,11 +6,23 @@
 
 > [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）插件精选列表。
 
+[浏览插件目录](https://awesome-dsh-plugin.com/zh/) · [添加 DSH 索引源](#add-the-index-to-dsh) · [提交插件](#贡献)
+
 DeepSeek Harness 是 DeepSeek 开源的 agent harness——既是可直接运行的 Coding Agent（提供 Web 与 headless 两种形式），底层又是一套「一切皆插件」的框架：模型、工具、沙箱、会话存储、UI、乃至 Agent Loop 本身都是插件。插件既可以扩展官方 Coding Agent，也可以替换其核心部件，甚至组装出完全不同的东西。
 
-本列表收录可通过 `dsh plugin add` 安装的社区插件（均声明了 `dsh.bundle` manifest）。欢迎 [PR](#贡献)。
+本列表收录可通过 `dsh plugin add` 安装的社区插件，每个插件都声明了 `dsh.bundle` manifest。
 
-> 📡 **这份列表也可以当作插件市场索引。** dsh 0.2.1 起，打开 **插件 → 发现（Discover）→ 索引源（Index sources）**，添加 `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json`。它就是这份列表的 format 1 索引，放在 npm 上分发，所以在哪里都快：dsh 给索引源的时间只有 15 秒，而同一份文档的 GitHub Pages 地址——`https://awesome-dsh-plugin.com/index.json` 及其镜像 `https://dshmarket.com/index.json`——在部分网络下会超过这个时间。官方的发现页和 `plugin_market` 智能体工具就能搜索同一份条目。索引收录在 npm 上发布、有明确版本的插件；仅 GitHub 的条目仍可用每个插件旁边的命令安装。
+<a name="add-the-index-to-dsh"></a>
+
+**添加 DSH 索引源。** 在 dsh 0.2.1 或更高版本中打开 **插件 → 发现（Discover）→ 索引源（Index sources）**，添加下面的地址。
+
+```text
+https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json
+```
+
+之后可以在「发现」页或用 `plugin_market` 工具搜索已发布到 npm 且有明确版本的插件。仅托管在 GitHub 上的插件可使用目录条目旁的安装命令。
+
+建议使用上面的 npm CDN 地址，以便在 DSH 的 15 秒索引源超时内完成加载。[目录站点](https://awesome-dsh-plugin.com/index.json)和[镜像](https://dshmarket.com/index.json)也提供同一份 format-1 索引。
 
 > 🛒 **推荐安装 [dsh-market](https://github.com/dsh-market/dsh-market#readme)**（可选）——DeepSeek Harness 里的插件市场，本列表的插件都在里面。界面简单好上手，一键安装、升级插件，一键切换主题：
 
